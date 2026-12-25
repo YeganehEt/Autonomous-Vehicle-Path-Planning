@@ -55,6 +55,14 @@ pip install osmnx
 ```bash
 python Comparison.py
 ```
+## Results and Visualization
+
+Example outputs of the path planning algorithms
+on real-world road networks.
+
+![Result 1](Screenshot%202026-12-25%20222634.png)
+
+![Result 2](Screenshot%202026-12-25%20222656.png)
 
 ## Limitations
 
